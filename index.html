@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<title>Helinä Eleonoora – Handmade Jewelry</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* Basisstijl */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fdfdfd;
+  color: #333;
+}
+header {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  padding: 20px 40px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  z-index: 100;
+}
+nav a {
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: bold;
+  color: #333;
+}
+nav a:hover { color: #555; }
+main { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+h1 { margin-bottom: 10px; }
+h2 { margin-top: 50px; margin-bottom: 20px; }
+p { line-height: 1.6; color: #555; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px; }
+img { width: 100%; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); cursor: pointer; transition: transform 0.2s; }
+img:hover { transform: scale(1.03); }
+footer { text-align: center; padding: 40px 20px; color: #777; font-size: 0.9em; }
+
+/* Lightbox */
+#lightboxOverlay {
+  position: fixed;
+  display: none;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+#lightboxOverlay img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<a href="#about">Over de maker</a>
+<a href="#bloody">Bloody Beautiful</a>
+<a href="#folded">Folded</a>
+<a href="#mechanical">Mechanical</a>
+<a href="#clowns">Clowns are people too</a>
+<a href="#creatures">Creatures</a>
+<a href="#organic">Organic structures</a>
+</nav>
+</header>
+
+<main>
+<section id="about">
+<h1>Helinä Eleonoora</h1>
+<img src="images/profielfoto.jpg" alt="Profielfoto" style="max-width:200px; margin-bottom:20px;">
+<p>Stories and moods captured in jewelry. I create small, wearable artworks using silver, gold, gemstones, and unconventional materials. My practice combines traditional goldsmithing techniques with experimentation in material and form, drawing inspiration from the natural world and anatomy—particularly rough surfaces, smooth organic lines, organs, and abstract internal structures. I also enjoy exploring humor and imagination through the creation of distorted faces and heads of various creatures.</p>
+<p>Education: Vocational School Schoonhoven (goldsmith), graduated in 2009 / Arts & Crafts (jewelry design) at Willem de Kooning Academie, graduated in 2015.</p>
+<p>Below is a glimpse of my work.</p>
+</section>
+
+<section id="bloody">
+<h2>Bloody Beautiful</h2>
+<div class="grid">
+<img src="images/werk1.jpg" alt="Bloody 1">
+<img src="images/werk2.jpg" alt="Bloody 2">
+<img src="images/werk3.jpg" alt="Bloody 3">
+</div>
+</section>
+
+<section id="folded">
+<h2>Folded</h2>
+<div class="grid">
+<img src="images/folded1.jpg" alt="Folded 1">
+<img src="images/folded2.jpg" alt="Folded 2">
+<img src="images/folded3.jpg" alt="Folded 3">
+<img src="images/folded4.jpg" alt="Folded 4">
+<img src="images/folded5.jpg" alt="Folded 5">
+</div>
+</section>
+
+<section id="mechanical">
+<h2>Mechanical</h2>
+<div class="grid">
+<img src="images/mech1.jpg" alt="Mechanical 1">
+<img src="images/mech2.jpg" alt="Mechanical 2">
+<img src="images/mech3.jpg" alt="Mechanical 3">
+<img src="images/mech4.jpg" alt="Mechanical 4">
+<img src="images/mech5.jpg" alt="Mechanical 5">
+</div>
+</section>
+
+<section id="clowns">
+<h2>Clowns are people too</h2>
+<div class="grid">
+<img src="images/clown1.jpg" alt="Clown 1">
+<img src="images/clown2.jpg" alt="Clown 2">
+<img src="images/clown3.jpg" alt="Clown 3">
+<img src="images/clown4.jpg" alt="Clown 4">
+<img src="images/clown5.jpg" alt="Clown 5">
+</div>
+</section>
+
+<section id="creatures">
+<h2>Creatures</h2>
+<div class="grid">
+<img src="images/creature1.jpg" alt="Creature 1">
+<img src="images/creature2.jpg" alt="Creature 2">
+<img src="images/creature3.jpg" alt="Creature 3">
+<img src="images/creature4.jpg" alt="Creature 4">
+<img src="images/creature5.jpg" alt="Creature 5">
+</div>
+</section>
+
+<section id="organic">
+<h2>Organic structures</h2>
+<div class="grid">
+<img src="images/os1.jpg" alt="Organic 1">
+<img src="images/os2.jpg" alt="Organic 2">
+<img src="images/os3.jpg" alt="Organic 3">
+<img src="images/os4.jpg" alt="Organic 4">
+<img src="images/os5.jpg" alt="Organic 5">
+</div>
+</section>
+
+<p style="margin-top:40px;">
+Contact: <a href="mailto:jij@email.nl">jij@email.nl</a>
+</p>
+</main>
+
+<footer>
+&copy; 2026 Helinä Eleonoora
+</footer>
+
+<!-- Lightbox overlay -->
+<div id="lightboxOverlay">
+<img src="" alt="Vergrote afbeelding">
+</div>
+
+<script>
+// Lightbox functionaliteit
+const lightbox = document.getElementById('lightboxOverlay');
+const lightboxImg = lightbox.querySelector('img');
+
+document.querySelectorAll('main img').forEach(img => {
+  img.addEventListener('click', () => {
+    lightbox.style.display = 'flex';
+    lightboxImg.src = img.src;
+  });
+});
+
+lightbox.addEventListener('click', () => {
+  lightbox.style.display = 'none';
+});
+</script>
+
+</body>
+</html>
